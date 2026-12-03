@@ -1,6 +1,6 @@
 # Maintainer <edacval at gmail dot com>
 
-_default_tag=2.4.4
+_default_tag=2.4.5
 _tag=${_tag:-${_default_tag}}
 _zfsrev=${_zfsrev:-zfs-${_tag}}
 
@@ -64,4 +64,4 @@ package_zfs-kernel-headers-shared() {
     make DESTDIR="${pkgdir}" install
 }
 
-sha256sums=('6774962dfcf1e4f815e278e9ef70ffb616fc0b2ac476520181a6fffe188cb4f5')
+sha256sums=('e5f11ad0d8d87fa8d10e8d5c051b476f4f694aad6211254a3e54472b0dcacd67')
