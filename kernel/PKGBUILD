@@ -1,6 +1,6 @@
 # Maintainer <edacval at gmail dot com>
 
-_default_tag=2.3.9
+_default_tag=2.3.10
 _tag=${_tag:-${_default_tag}}
 _zfsrev=${_zfsrev:-zfs-${_tag}}
 
@@ -102,4 +102,4 @@ for _p in ${pkgname[@]}; do
     }"
 done
 
-sha256sums=('c43e36f6993c25809837c406dd857c320d8451dc8716d14ad28f6f5685135ad4')
+sha256sums=('327c6ebead92a128f302b709f11cbbca6fcf0f2bba071bb58d0e617011a64b42')
